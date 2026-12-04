@@ -1,0 +1,59 @@
+{
+ "durationSec": {
+  "birds": 19,
+  "fire": 115,
+  "rain": 95,
+  "river": 86,
+  "thunder": 8,
+  "waves": 115,
+  "wind": 43
+ },
+ "encoding": "base64",
+ "names": {
+  "birds": "Birds",
+  "fire": "Fire",
+  "rain": "Rain",
+  "river": "River",
+  "thunder": "Thunder",
+  "waves": "Waves",
+  "wind": "Wind"
+ },
+ "note": "Background-sound catalogue for Durri v1.7.8 (2026-12-04). Ahmed supplied these 7 recordings himself and ordered the previous 13-sound catalogue deleted. Each hosted .mp3 file contains Base64 TEXT of the processed seamless loop (44.1 kHz stereo MP3, 96 kbps, loudnorm -23 LUFS, tail-to-head crossfade) - the same hosting pattern as photos/. sha256/sizeBytes/durationSec describe the DECODED bytes.",
+ "order": [
+  "thunder",
+  "birds",
+  "river",
+  "wind",
+  "rain",
+  "waves",
+  "fire"
+ ],
+ "sha256": {
+  "birds": "0061776c610485f94f37e2547f5a3d5c449863a098466ee3b3feb86f4e4f3ee2",
+  "fire": "718845531db3f4b234207ab481efa18010b223ba4169cb29b1262b15d371b3ec",
+  "rain": "87fec462abe6846b6f1ca20bd5ab044bb90d643c17d77046eb3f28a09b9069fb",
+  "river": "1d7911edc8a609f6d104b3d01b409542718f1a897cb4ad1146b53944f8a13acd",
+  "thunder": "7aea74c32c99738b3aad72393332ddba4efd7ca5458e7a849d50157c03135c59",
+  "waves": "e6995752815eee386585b843330a66814eef792e0e224a85a4cea0cc6311abbb",
+  "wind": "04c3fba774858f23cb66ce06cfe06d9d17b819399b02d382d2a081520a093e7b"
+ },
+ "sizeBytes": {
+  "birds": 234236,
+  "fire": 1380906,
+  "rain": 1140789,
+  "river": 1030448,
+  "thunder": 101327,
+  "waves": 1380907,
+  "wind": 517298
+ },
+ "sounds": {
+  "birds": "https://raw.githubusercontent.com/ahmedanan0/quran/main/sounds/birds.mp3",
+  "fire": "https://raw.githubusercontent.com/ahmedanan0/quran/main/sounds/fire.mp3",
+  "rain": "https://raw.githubusercontent.com/ahmedanan0/quran/main/sounds/rain.mp3",
+  "river": "https://raw.githubusercontent.com/ahmedanan0/quran/main/sounds/river.mp3",
+  "thunder": "https://raw.githubusercontent.com/ahmedanan0/quran/main/sounds/thunder.mp3",
+  "waves": "https://raw.githubusercontent.com/ahmedanan0/quran/main/sounds/waves.mp3",
+  "wind": "https://raw.githubusercontent.com/ahmedanan0/quran/main/sounds/wind.mp3"
+ },
+ "version": 2
+}
